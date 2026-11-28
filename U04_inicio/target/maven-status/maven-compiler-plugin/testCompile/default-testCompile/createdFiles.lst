@@ -1,0 +1,3 @@
+mx\edu\backendacademico\BackendAcademicoApplicationTests.class
+mx\edu\backendacademico\domain\AlumnoTest.class
+mx\edu\backendacademico\service\AlumnoServiceConcurrenciaTest.class

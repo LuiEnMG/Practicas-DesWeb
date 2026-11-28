@@ -1,0 +1,1 @@
+Se puede cambiar el puerto en ejecución mediante parámetros de ejecución, o se puede cambiar el puerto en el archivo application.properties. En ambos casos no se están modificando los archivos Java de la aplicación, solo lo que recibe.
